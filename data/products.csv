@@ -1,0 +1,16 @@
+product_id,name,category,price,stock
+PRD001,Business Analytics Suite,Software,1200.0,31
+PRD002,CRM Enterprise License,Software,890.0,38
+PRD003,Cloud Storage Plan (1TB),Cloud,150.0,24
+PRD004,AI Chatbot Module,AI Tools,450.0,40
+PRD005,Data Pipeline Connector,Integration,320.0,46
+PRD006,Report Builder Pro,Software,280.0,16
+PRD007,API Gateway Access,Cloud,200.0,44
+PRD008,Security Audit Package,Services,750.0,30
+PRD009,Training & Onboarding,Services,500.0,37
+PRD010,Mobile App License,Software,180.0,14
+PRD011,Advanced ML Models Pack,AI Tools,1500.0,33
+PRD012,Email Automation Module,Integration,220.0,8
+PRD013,Dashboard Template Bundle,Software,120.0,23
+PRD014,Custom Integration Dev,Services,2000.0,29
+PRD015,Priority Support Plan,Services,400.0,3

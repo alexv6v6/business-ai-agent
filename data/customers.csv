@@ -1,0 +1,41 @@
+customer_id,name,segment,city,since_year
+CUST001,Acme Corp,SMB,Barranquilla,2020
+CUST002,TechNova SAS,Startup,Bucaramanga,2020
+CUST003,Bright Solutions,SMB,Cali,2018
+CUST004,Delta Logistics,SMB,Bogotá,2020
+CUST005,Sigma Analytics,Enterprise,Barranquilla,2022
+CUST006,BlueWave Industries,Enterprise,Medellín,2019
+CUST007,NorthStar Trading,Enterprise,Barranquilla,2019
+CUST008,Apex Retail,Startup,Medellín,2018
+CUST009,Meridian Group,SMB,Medellín,2021
+CUST010,Orion Services,SMB,Barranquilla,2018
+CUST011,Pacific Ventures,Enterprise,Bucaramanga,2021
+CUST012,Summit Enterprises,Startup,Medellín,2019
+CUST013,Vertex Digital,Startup,Medellín,2018
+CUST014,Global Link SA,Enterprise,Barranquilla,2023
+CUST015,Horizon Consulting,Enterprise,Medellín,2022
+CUST016,ClearPath Co,Enterprise,Medellín,2020
+CUST017,Pinnacle Systems,SMB,Barranquilla,2021
+CUST018,Sterling Associates,SMB,Barranquilla,2023
+CUST019,Cascade Holdings,SMB,Bogotá,2020
+CUST020,Nexus Partners,SMB,Bucaramanga,2020
+CUST021,Falcon Distributors,SMB,Bucaramanga,2018
+CUST022,Aurora Technologies,Enterprise,Medellín,2020
+CUST023,Metro Commerce,SMB,Bucaramanga,2022
+CUST024,Skyline Corp,SMB,Medellín,2023
+CUST025,Quantum Dynamics,SMB,Bogotá,2020
+CUST026,Atlas Import Export,Startup,Barranquilla,2018
+CUST027,Velox Logistics,Enterprise,Barranquilla,2022
+CUST028,Prism Analytics,SMB,Barranquilla,2019
+CUST029,Cobalt Industries,SMB,Bucaramanga,2023
+CUST030,Ember Solutions,Enterprise,Bogotá,2020
+CUST031,Granite Services,SMB,Bucaramanga,2018
+CUST032,Lynx Digital,Enterprise,Bucaramanga,2019
+CUST033,Nova Trading,Enterprise,Bogotá,2019
+CUST034,Osprey Group,Startup,Bogotá,2021
+CUST035,Radiant Consulting,Startup,Bogotá,2022
+CUST036,Titan Retail,Startup,Bogotá,2020
+CUST037,Umbra Systems,SMB,Barranquilla,2018
+CUST038,Vantage Partners,Enterprise,Cali,2021
+CUST039,Willow Enterprises,SMB,Cali,2022
+CUST040,Zenith Holdings,SMB,Bogotá,2021

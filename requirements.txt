@@ -1,0 +1,11 @@
+langchain==0.3.27
+langchain-google-genai==2.1.4
+langchain-core==0.3.74
+langchain-community==0.3.27
+fastapi==0.115.0
+uvicorn==0.30.6
+streamlit==1.37.1
+pandas>=2.0.0
+numpy>=1.26.0
+python-dotenv==1.0.1
+pydantic>=2.0.0
